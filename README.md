@@ -5,7 +5,7 @@ Bu depo, Contiki-NG işletim sistemi ve Cooja simülatörü üzerinde, kablosuz 
 ## Proje Sunum Videosu
 Projenin Cooja ortamında çalıştırılması, kod yapısı ve teorik açıklamaları içeren yüksek çözünürlüklü YouTube videosuna aşağıdaki linkten erişebilirsiniz:
 
-👉 **[PROJE SUNUM VİDEOSU LİNKİ - YOUTUBE](BURAYA_YOUTUBE_LINIZI_EKLEYINIZ)**
+👉 **[PROJE SUNUM VİDEOSU LİNKİ - YOUTUBE](https://youtu.be/J7FUmlYtVNY)**
 
 ---
 
